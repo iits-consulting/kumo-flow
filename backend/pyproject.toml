@@ -23,7 +23,7 @@ dependencies = [
     "scipy>=1.18.0",
     "torch>=2.13.0",
     "torchvision>=0.28.0",
-    "transformers>=5.0",
+    "transformers>=5.25.0",
     "umap-learn>=0.5.12",
     "uvicorn>=0.51.0",
 ]
